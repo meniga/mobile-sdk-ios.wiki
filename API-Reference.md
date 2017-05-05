@@ -1,0 +1,1 @@
+The API Reference is generated with Xcode and can be found <a href="http://docs.dev.meniga.net/docs/front-ends/mobile-sdk/ios/api/" target="_blank">here</a>
