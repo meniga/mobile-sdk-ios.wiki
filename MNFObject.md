@@ -5,7 +5,7 @@ Lastly all objects have a state handling mechanism. We have a *dirty* property i
 Several objects implement a class method for creation with varying parameters which is prefixed with *createWith...*. If such method is exposed by the object, this should be used for creation and not *init* instance method.
 You can also revert an object. Reverting an object restores its state to the last valid state received from the server.
 
-##MNFFeed
+## MNFFeed
 The activity feed provides a way of collecting useful information on a user's finances in a single API call. The feed is comprised of an array of feed items which each can represent different objects in the feed such as transactions, user events and offers.
 
 ### Fetch the feed

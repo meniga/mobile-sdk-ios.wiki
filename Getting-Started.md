@@ -26,7 +26,7 @@ To avoid runtime crashes you will have to add *`-ObjC`* under *`Other Linker Fla
 
 After this you should be able to use the framework from any swift file without import statement.
 
-##Initialize the SDK
+## Initialize the SDK
 
 To initialize the Meniga SDK you must add the following in you AppDelegates *`application:didFinishLaunchingWithOptions:`*
 
@@ -44,7 +44,7 @@ Additionally, if your endpoints are distributed across several URLs you can add 
 
 This will point all requests made from the MNFTransaction class to the specified base URL.
 
-##Authentication
+## Authentication
 
 The MenigaSDK provides in interface for injecting authorization tokens into the HTTP header fields and cookies.
 
